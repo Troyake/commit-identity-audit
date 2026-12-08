@@ -1,5 +1,7 @@
 # Commit Identity Audit
 
+[Português (Brasil)](README.pt-BR.md)
+
 A small, offline command-line tool that checks whether recent Git commits use a
 GitHub `noreply` author address or another address that may need to be linked to
 your GitHub account.
@@ -48,6 +50,12 @@ will count a commit.
 Commit email values are read locally only to classify them. They are never
 included in terminal output or JSON output. No telemetry, network access, or
 repository writes are performed.
+
+## Project note
+
+This initial implementation was prepared with AI assistance. Review the code and
+reports before relying on them; GitHub attribution rules and program eligibility
+are determined by GitHub and the relevant program, not by this tool.
 
 ## License
 
